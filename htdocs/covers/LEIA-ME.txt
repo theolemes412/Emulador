@@ -1,0 +1,1 @@
+Opcional: capa com o mesmo nome-base da ROM. Ex.: jogo.gba e jogo.jpg
